@@ -1,3 +1,4 @@
+![](https://github.com/chih98/plate-ios/blob/master/Plate%20Wiki.png)
 ## Welcome to the Plate Wiki!
 
 Here you'll be able to find some more technical information about Plate. 
